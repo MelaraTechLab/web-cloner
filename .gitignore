@@ -1,0 +1,4 @@
+node_modules/
+cloned-site/
+*.log
+.DS_Store
